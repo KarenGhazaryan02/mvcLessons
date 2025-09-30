@@ -1,4 +1,4 @@
-from .view import get_login_credentils
+from .view import get_login_credentials
 from .model import validate_credentials
 
 def login_user()->None:
@@ -7,7 +7,7 @@ def login_user()->None:
     and will save gathered info in database
     """
     print ("---- Login to the system ----")
-    user_info = get_login_credentils()
+    user_info = get_login_credentials()
     result = validate_credentials(user_info)
 
     print("Login Successfull")

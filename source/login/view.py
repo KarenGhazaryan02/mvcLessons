@@ -1,6 +1,6 @@
 
 
-def get_login_credentils()->dict:
+def get_login_credentials()->dict:
     """this view will get user credentials to login
     to the system
     """
